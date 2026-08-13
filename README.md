@@ -1,3 +1,5 @@
+
+
 # Inventory-Management-System
 
 ## Steps to Run
@@ -6,6 +8,8 @@
 - activate virtual environment: `./VENV_FILES/django/bin/activate`
 - install requirements: `pip install -r requirements.txt`
 - go to IMS folder: `cd IMS`
+- apply database migrations: `python manage.py migrate`
+- load initial data: `python manage.py loaddata data.json`
 - Run the server: `python manage.py runserver`
 
 
